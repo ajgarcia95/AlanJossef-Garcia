@@ -1,27 +1,29 @@
 # Individual Research Paper: research brief
 
-<!-- TODO(Alan): write every section in your own words before research starts. Delete these comments as you go. -->
-
 ## The challenge
 
-<!-- What the problem is, who it affects, and why it matters now. Keep the scope narrow. -->
+While housing across all of Hawaii is notoriously expensive, focusing specifically on the severe shortage of affordable rental units and starter homes in urban Honolulu and the greater Oahu market highlights where the crisis is sharpest. With median single-family home prices hovering near $1.2 million and HUD's FY2026 Fair Market Rent for a two-bedroom unit in Urban Honolulu at $2,642 per month, the people hurt most are local working-class renters and young first-time homebuyers earning local wages. Because incomes have failed to keep pace with housing costs (to verify), many young adults are forced into multi-generational overcrowding (to verify).
+
+In 2026, Honolulu's housing crunch has reached a critical tipping point because it is colliding with broader inflationary pressures across the islands. Consumer prices in urban Hawaiʻi have continued to outpace the national average (to verify), driven by grocery bills that sit well above the U.S. norm (to verify), leaving local households with almost no margin to save for a down payment. At the same time, state and county lawmakers in 2026 have been forced to confront a projected statewide deficit of roughly 64,500 housing units by the end of 2027 (to verify), making the day-to-day reality of friends, coworkers, and families struggling just to cover monthly rent an urgent policy issue rather than an abstract statistic.
 
 ## Course concepts I will use
 
-<!-- Name the micro and/or macro concepts and say what each one explains about the problem. -->
+Three core economic concepts explain why Honolulu housing prices remain stubbornly high. First, inelasticity of supply shows why rising prices fail to quickly trigger new construction: Oʻahu's strict geographic boundaries between the mountains and the ocean, combined with multi-year permitting delays, prevent developers from rapidly expanding the housing stock when demand rises. Second, barriers to entry and government regulation such as restrictive single-family zoning and lengthy environmental and cultural review processes drive up development costs and limit the construction of mid-density apartments and starter homes. Finally, outside demand from off-island buyers, remote workers earning mainland salaries, and vacation rental investors shifts the demand curve outward, bidding up home prices and rents far beyond what local wage earners can afford.
 
 ## My position (working hypothesis)
 
-<!-- The policy or strategy you expect to recommend, and why. -->
+If I were in charge of housing policy in Honolulu, I would prioritize upzoning single-family neighborhoods near transit corridors and streamlining the permitting process for mid-density housing like duplexes, triplexes, and Accessory Dwelling Units (ADUs). Attacking the problem from the supply side directly addresses the root cause of high prices by making Oʻahu's housing supply more elastic. Rather than relying solely on temporary subsidies that can inadvertently push prices even higher, lowering regulatory barriers allows more homes to be built on existing urban land, gradually easing competition for both renters and first-time buyers.
 
 ## Planned analysis
 
-<!-- What you will look at now and next, the conditions you will name, and the figure you expect to make. -->
+To evaluate Honolulu's affordability crisis, my analysis will rely on three key visual figures. The first figure, based on HUD Fair Market Rent data, will track rising baseline rental costs in Urban Honolulu over time to illustrate the widening rent-burden gap. The second figure will compare Oʻahu's median single-family home price against Honolulu's median household income to show how far typical local earners fall short of qualifying for a starter home. The third figure, a supply-and-demand diagram, will demonstrate how a steep, inelastic supply curve combined with an outward shift in demand drives sharp price spikes, and how upzoning flattens and shifts the supply curve rightward to lower equilibrium prices.
+
+To frame the policy stakes for "now versus next," if upzoning and permitting reforms do not pass, housing supply will remain rigid against growing demand, pushing rents and home prices even higher. Conversely, if upzoning and permitting reforms pass, builders will be able to add mid-density units near transit lines more quickly, gradually easing rental competition and stabilizing entry-level housing costs over the next several years. All empirical figures and projections in this analysis will be drawn from four primary sources: U.S. Department of Housing and Urban Development (HUD) Fair Market Rent datasets, U.S. Census Bureau American Community Survey data on income and cost burdens, Honolulu Board of Realtors MLS market reports, and the University of Hawaiʻi Economic Research Organization's (UHERO) Hawaiʻi Housing Factbook and Housing Dashboard (to verify).
 
 ## Strongest objection I expect
 
-<!-- The best argument against your position. -->
+The strongest pushback against upzoning and faster permitting comes from current neighborhood homeowners and local community associations. They argue that adding mid-density housing will worsen street parking and traffic congestion, alter neighborhood character, and overwhelm Honolulu's aging water and sewer capacity. In the paper, I will answer this by showing how focusing density along existing rail and bus transit corridors reduces car dependency while directing county infrastructure funds toward targeted utility upgrades rather than blocking new homes altogether.
 
 ## How I would know I was wrong
 
-<!-- What evidence would make you change your recommendation. -->
+I would reconsider this policy if real-world data showed that newly built, higher-density units were overwhelmingly purchased by off-island investors or left vacant as second homes rather than being occupied by local residents, leaving local rents just as unaffordable as before. Evidence that municipal infrastructure bottlenecks such as insufficient sewer or water capacity prevented developers from actually using the new zoning rules to build would also prove that upzoning alone cannot solve Honolulu's housing crisis without major public utility investments first.

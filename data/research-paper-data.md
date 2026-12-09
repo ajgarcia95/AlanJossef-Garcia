@@ -92,3 +92,20 @@ Source: Honolulu Board of REALTORS®, Annual Residential Resales Data for Oahu (
 | Groceries above U.S. norm | Alan cut this in the spec (no source) | n/a | cut |
 
 Note: BLS could not publish 12-month changes for October 2026 because October 2025 data were not collected (shutdown). Use September 2026 for both CPI figures.
+
+## 6. Evidence for the recommendation and objection (UHERO upzoning brief)
+
+Source: Steven Bond-Smith, "Brief: What if Honolulu upzoned everywhere? Lessons for solving a housing crisis from Aotearoa," UHERO, September 10, 2026.
+https://uhero.hawaii.edu/brief-what-if-honolulu-upzoned-everywhere-lessons-for-solving-a-housing-crisis-from-aotearoa/
+
+| Point | What the brief says | Status |
+|---|---|---|
+| What Auckland did | Nov 2016 Unitary Plan lifted density caps on about three-quarters of residential land (multiple dwellings per lot; taller apartments in select transit corridors) | to check |
+| Construction response | Permits about 80% above trend; growth on upzoned land, little change on non-upzoned land | to check |
+| Rents | At six years, 2-BR rents 14–22% below the no-reform path; real rents up about 2% over seven years vs. an estimated 18–30% without reform | to check |
+| Honolulu estimate (2032) | About 9,700 additional completed homes; about 5,000 aging single-family lots redeveloped into about 15,000 homes; 2-BR rent $2,303 status quo vs. $1,981 (14% lower, conservative) | to check |
+| Infrastructure | Water, sewer and utility capacity can bind after rezoning; Oʻahu water comes from a finite aquifer; author argues building capacity ahead of demand is the cheaper mistake | to check |
+| Transit | Honolulu's TOD districts near Skyline stations already allow more density, but only through case-by-case permits, and take-up has been limited | to check |
+| Permitting speed | Median permit time about 9.5 months in 2024 | to check |
+| Neighborhood objections | Usually come from current residents (home values, neighborhood character); brief argues many owners of underbuilt lots would gain value | to check |
+| Traffic | The brief does not discuss traffic | n/a |

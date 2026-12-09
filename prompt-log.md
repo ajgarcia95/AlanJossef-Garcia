@@ -58,6 +58,7 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-09 | Me | Wrote draft 1 myself (all four sections) | n/a | Claude saved it word for word as `drafts/2026-12-09-draft.md` (added markdown headings only) |
 | 2026-12-09 | Claude | Critique draft 1 (no rewrite) | 12 ranked findings: section 3 contradicts the new Figure 1 (rent stays below the 30% line); "growing share of paychecks" unsupported; "rose steadily" (dips in FY17, FY21, FY26); "population growth" false (Census: -2.7% 2020-2025); unsourced 40%-on-Oahu, out-migration, food/energy, 3-4x rule, permit timelines; Figure 2 description off; objection answer lacks evidence; impact fees vs lowering barriers; figure order; section balance | <!-- TODO(Alan) --> |
 | 2026-12-09 | Claude | Renumber the figures in order of first reference | Supply-demand diagram is now Figure 1, HUD rent Figure 2, price-to-income Figure 3 (titles, file names, script, data-file headers). The spec still uses the old numbers | Approved |
+| 2026-12-09 | Claude | Look up the UHERO upzoning brief for my objection answer (fix #11) | Bond-Smith (UHERO, Sep 10, 2026): Auckland upzoned ~3/4 of residential land in 2016; permits ~80% above trend; 2-BR rents 14-22% below no-reform path at 6 years; Honolulu estimate ~9,700 extra homes by 2032, 2-BR rent $1,981 vs $2,303; infrastructure (aquifer, sewer) can bind; TOD near Skyline limited by case-by-case permits; median permit time ~9.5 months (2024); no traffic discussion. Added to data file as "to check" | <!-- TODO(Alan) --> |
 
 ## Errors caught
 

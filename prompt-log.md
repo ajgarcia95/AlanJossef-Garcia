@@ -62,6 +62,7 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-09 | Claude | Change "multi-year" to "months-long permitting" in my draft | One edit in the concepts section: "multi-year construction timelines prevent" became "months-long permitting prevents" (verb changed to match) | Approved; matches UHERO's ~9.5-month median permit time |
 | 2026-12-09 | Claude | Review my revised passages (two rounds) | Round 1: flagged inflation "contributing to" overcrowding (causal, and different years); "confirming" too strong; remote-worker claim unsourced; "shrinking cushion" unsupported by Figure 2; "22 percent" was the top of a 14-22% range; Auckland "shares Honolulu's geography" unsourced; capital funds vs car dependency mixed up. Round 2: all fixed | Rewrote each passage myself |
 | 2026-12-09 | Claude | Splice my revised passages into the draft | Replaced the old sentences in all four sections with my passages; kept my section-1 opening sentence, the section-3 opening sentence and the "Looking ahead" sentence; dropped the old sentences each passage replaced. 958 words after revision | <!-- TODO(Alan) --> |
+| 2026-12-09 | Claude | Place my fixes for the 3 remaining issues | Replaced section 3's first paragraph (ownership-specific gap, ratio formula and sources restored), the "Conversely" paragraph (duplexes/triplexes restored) and section 4's evidence paragraph (UHERO 9,700-home estimate and case-by-case TOD added) with my text | <!-- TODO(Alan) --> |
 
 ## Errors caught
 

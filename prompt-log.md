@@ -35,6 +35,14 @@ To verify the model, I performed several hands-on checks myself. In the Stage 2 
 
 Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specifically, Claude handled the recalculations for both the raised-cap scenario and the single-crop scenario to verify how the optimization model behaved under modified capacity limits and constraints. AI was also used to streamline my concepts and ideas to a more presentable and elaborated answers with extensive grammar structure checks.
 
+## Individual Research Paper (housing costs in Hawaiʻi)
+
+| Date | Tool | What I asked | What I got | What I did with it |
+|---|---|---|---|---|
+| 2026-12-08 | Claude | Walk me through the research paper step by step so it's done by Fri 12/11 | Summary of the assignment page (four jobs, files, format, AI rules) and a step-by-step plan | <!-- TODO(Alan) --> |
+| 2026-12-08 | Claude | Which topic, inflation or housing costs, has the best current credible data? | Compared data sources: Honolulu Board of Realtors monthly medians, UHERO Housing Factbook 2026 and policy briefs (Bill 7, upzoning), BLS Urban Hawaii CPI (published every two months, with an Oct 2025 gap). Suggested housing because a local policy recommendation is easier to make | Chose housing costs in Hawaiʻi (my decision) |
+| 2026-12-08 | Claude | Set up the repo for the paper | `scratch/` added to `.gitignore`, `capabilities/economic-research/README.md`, empty brief scaffold (headings only), this log section | <!-- TODO(Alan) --> |
+
 ## Errors caught
 
 Where a model's output was wrong and how I caught it.

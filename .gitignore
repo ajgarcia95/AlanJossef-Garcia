@@ -28,3 +28,6 @@ Thumbs.db
 ~$*.xlsm
 ~$*.docx
 ~$*.pptx
+
+# Scratch work (the only ignored working folder for the research paper)
+scratch/

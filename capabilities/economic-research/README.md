@@ -6,4 +6,4 @@ Individual research paper: using course economics (micro and macro) to explain a
 
 - Individual Research Paper: housing costs in Hawaiʻi
 
-**Exercised in:** Individual Research Paper (AI-LMS): brief (`docs/briefs/2026-12-08-research-brief.md`), spec (`spec.md` in this folder); drafts, paper and figures to be added as they are committed.
+**Exercised in:** Individual Research Paper (AI-LMS): brief (`docs/briefs/2026-12-08-research-brief.md`), spec (`spec.md` in this folder), drafts (`drafts/`), figures (`figures/`); paper to be added when committed.

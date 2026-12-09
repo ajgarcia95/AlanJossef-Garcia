@@ -4,7 +4,7 @@ Collected by Claude on 2026-12-09 from the sources in the spec. Status column:
 **to check** = Alan has not yet opened the source and confirmed the number; **checked** = confirmed by Alan.
 ⚠ = a problem Claude found; resolve it before using the number.
 
-## 1. HUD Fair Market Rent, 2-bedroom, Urban Honolulu MSA (Figure 1)
+## 1. HUD Fair Market Rent, 2-bedroom, Urban Honolulu MSA (paper's Figure 2)
 
 FY2016–FY2025 values are the "Fair Market Rent" row printed in HUD's annual HOME Program Rent Limits for Hawaii
 (huduser.gov, `HOME_RentLimits_State_HI_<year>.pdf`). FY2026 is from HUD's corrected FY2026 notice in the Federal Register.
@@ -26,7 +26,7 @@ FY2016–FY2025 values are the "Fair Market Rent" row printed in HUD's annual HO
 ⚠ FY2026 ($2,642) is **lower** than FY2025 ($2,687). The paper's text should acknowledge this and not say rent rose every year.
 ⚠ Fair Market Rent is HUD's 40th-percentile gross rent (rent + tenant-paid utilities), not the median. Label it that way.
 
-## 2. HUD Area Median Family Income, Urban Honolulu (Figure 1, 30% line)
+## 2. HUD Area Median Family Income, Urban Honolulu (paper's Figure 2, 30% line)
 
 | FY | Median family income ($) | Source | Status |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Note: the City's DPP "100% of median" table shows a higher number ($154,000 for 
 
 30% line formula: 30% × median family income ÷ 12 = affordable monthly rent.
 
-## 3. Median household income, Honolulu County (Figure 2)
+## 3. Median household income, Honolulu County (paper's Figure 3)
 
 ⚠ The spec says ACS 1-year estimates. Claude could not pull those (Census's data API needs a key, and data.census.gov does not load in Claude's tools).
 The series below is the Census **SAIPE** estimate (Small Area Income and Poverty Estimates), from FRED series MHIHI15003A052NCEN. It has 2020 but stops at 2024. Alan chose SAIPE 2016–2024 (2026-12-09); the spec was updated to match.
@@ -65,7 +65,7 @@ The series below is the Census **SAIPE** estimate (Small Area Income and Poverty
 
 Source: U.S. Census Bureau, Small Area Income and Poverty Estimates, retrieved from FRED (fred.stlouisfed.org/series/MHIHI15003A052NCEN).
 
-## 4. Oʻahu median single-family resale price (Figure 2)
+## 4. Oʻahu median single-family resale price (paper's Figure 3)
 
 Source: Honolulu Board of REALTORS®, Annual Residential Resales Data for Oahu (hicentral.com/pdf/annsales.pdf).
 

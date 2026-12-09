@@ -129,3 +129,48 @@ plt.close(fig)
 for y, r in zip(years, ratio):
     print(y, round(r, 2))
 print("E1", [round(v, 2) for v in E1], "E2", [round(v, 2) for v in E2], "E3", [round(v, 2) for v in E3])
+
+# ---------------------------------------------------------------- Figure 1
+fy = list(range(2016, 2027))
+# HUD 2-BR Fair Market Rent, Urban Honolulu MSA (HOME Rent Limits FY2016-25; FY2026 Federal Register correction)
+fmr = [1985, 1982, 2031, 2067, 2160, 2073, 2240, 2247, 2388, 2687, 2642]
+# HUD Area Median Family Income, Urban Honolulu MSA
+mfi = [87900, 86600, 96000, 99000, 101600, 106000, 113300, 121400, 120100, 129300, 133400]
+afford = [0.30 * m / 12 for m in mfi]
+
+fig, ax = plt.subplots(figsize=(6.5, 3.9))
+ax.plot(fy, fmr, color=BLUE, linewidth=2, marker="o", markersize=6,
+        markeredgecolor="white", markeredgewidth=1.5, zorder=3)
+ax.plot(fy, afford, color=MUTED, linewidth=2, linestyle="--", zorder=2)
+ax.set_ylim(0, 3600)
+ax.set_xlim(2015.6, 2026.4)
+ax.set_xticks(fy)
+ax.set_xticklabels([f"FY{str(y)[2:]}" for y in fy])
+ax.set_ylabel("Dollars per month")
+ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"${v:,.0f}"))
+ax.grid(axis="y", color=GRID, linewidth=0.8)
+ax.set_axisbelow(True)
+for side in ("top", "right"):
+    ax.spines[side].set_visible(False)
+
+for idx in (0, len(fy) - 1):
+    ax.annotate(f"${fmr[idx]:,}", (fy[idx], fmr[idx]), textcoords="offset points",
+                xytext=(0, -18), ha="center", fontsize=10)
+    ax.annotate(f"${afford[idx]:,.0f}", (fy[idx], afford[idx]), textcoords="offset points",
+                xytext=(0, 9), ha="center", fontsize=10, color=MUTED)
+ax.text(2020.0, 1800, "2-bedroom Fair Market Rent", color=TEXT, fontsize=10.5, ha="center")
+ax.text(2019.6, 2780, "30% of median family income ÷ 12", color=MUTED, fontsize=10.5, ha="center")
+
+ax.set_title("Figure 1. HUD two-bedroom Fair Market Rent vs. rent affordable at 30% of\n"
+             "median family income, Urban Honolulu, FY2016–FY2026",
+             loc="left", fontsize=11.5)
+fig.text(0.01, 0.01,
+         "Sources: U.S. Department of Housing and Urban Development (HUD), Fair Market Rents and Income Limits. "
+         "Fair Market Rent is\nHUD's 40th-percentile gross rent (rent plus utilities). Income is HUD's area median "
+         "family income (family, not household).",
+         fontsize=8.5, color=MUTED, ha="left", va="bottom")
+fig.tight_layout(rect=(0, 0.07, 1, 1))
+fig.savefig(OUT / "figure1-hud-rent.png", dpi=300)
+plt.close(fig)
+for y, r, a in zip(fy, fmr, afford):
+    print(y, r, round(a), f"{r / (mfi[fy.index(y)] / 12):.1%}")

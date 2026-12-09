@@ -84,8 +84,11 @@ Source: Honolulu Board of REALTORS®, Annual Residential Resales Data for Oahu (
 
 ## 5. Context claims (from the brief)
 
-| Claim | Status |
-|---|---|
-| 64,500-unit statewide shortfall by 2027 | not yet searched |
-| Urban Hawaiʻi CPI vs. U.S. average | not yet searched |
-| Overcrowding (Census tables) | not yet searched |
+| Claim in brief | What the source actually says | Source | Status |
+|---|---|---|---|
+| "64,500-unit statewide deficit by end of 2027" | ⚠ The exact figure is **64,490** units needed statewide for 2023–2027 (current plus pent-up demand). It comes from the **HHFDC 2024 Hawaiʻi Housing Planning Study**, not UHERO or the DBEDT demand report. HHFDC's 2019 study had estimated 50,156 for 2020–2025 | HHFDC HHPS landing page (dbedt.hawaii.gov/hhfdc/hhps-landing-page/); 2024 HHPS slide deck (May 8, 2025) | to check |
+| Urban Hawaiʻi prices outpacing the U.S. | Urban Hawaii CPI-U up **5.2%** for the year ending September 2026 (shelter +4.2%); U.S. city average up **3.7%** for the 12 months ending September 2026 | BLS, CPI Honolulu Area, September 2026 (released Oct 14, 2026); BLS CPI news release, September 2026 (Oct 14, 2026) | to check |
+| Overcrowding | Honolulu County: 3.7% of occupied units have more than 1.5 occupants per room (2018–2022 ACS 5-year average) | State of Hawaii Data Book 2023, Table 21.17 (from Census ACS) | to check (or cut) |
+| Groceries above U.S. norm | Alan cut this in the spec (no source) | n/a | cut |
+
+Note: BLS could not publish 12-month changes for October 2026 because October 2025 data were not collected (shutdown). Use September 2026 for both CPI figures.

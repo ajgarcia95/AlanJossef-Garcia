@@ -84,6 +84,8 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-10 | Claude | Test whether draft 2 fits in 4 pages | Formatted the body (12-pt Times-metric font, double-spaced, 1-inch margins, headings, no title page/figures/references) and converted to PDF: 5 pages, about 103 words onto page 5. Needs about 110-130 words cut | <!-- TODO(Alan) --> |
 | 2026-12-10 | Claude | Suggest cuts to fit 4 pages | Eight cuts (A-H): shorter scale caveat; repeated regulatory sentence; general incidence sentence; Auckland land share and 10.0-to-8.2; "remains falsifiable" lead-in; shelter detail; transaction counts; Census lead-in | Took all eight; Claude applied them (shortest wording for A, E, H) |
 | 2026-12-10 | Claude | Re-run the page test after the eight cuts | Still 5 pages, 37 words onto page 5 (body now 1,134 words incl. headings and citations). Needs about 50-60 more words cut for a safe margin | <!-- TODO(Alan) --> |
+| 2026-12-10 | Claude | Suggest a second round of cuts | Five more (I-M): repeated infrastructure sentence; shorter Figure 1 sentence; "retain local workers" add-on; unsourced remote-worker aside; shorter lead-in to section 3 | Took all five; Claude applied them with its suggested wording for J and M |
+| 2026-12-10 | Claude | Re-run the page test | 4 pages: page 4 has 21 of 23 lines filled (2 spare lines). Body 1,074 words incl. headings and citations | <!-- TODO(Alan) --> |
 
 ## Errors caught
 

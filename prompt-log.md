@@ -69,6 +69,7 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-10 | Claude | Place my answer to instructor question 2 | Replaced my "Conversely, if upzoning passes" paragraph with my revision (shift and flatten; flattening matters more for the next demand increase) | <!-- TODO(Alan) --> |
 | 2026-12-10 | Claude | Apply the two suggested word tweaks in my question 2 paragraph | "immediate" became "one-time"; "pure price spikes" became "mostly price increases" | Approved both |
 | 2026-12-10 | Claude | Place my answer to instructor question 3 | Added my three sentences at the end of the recommendation paragraph (upzoning as a foundation, not a cure-all; 9,700 is about 15% of 64,490; different geography and timeline; pair with infrastructure and permitting). Claude checked 9,700 / 64,490 = 15.0% | <!-- TODO(Alan) --> |
+| 2026-12-10 | Claude | Place my answer to instructor question 4 | Replaced the whole objection paragraph with my revision: each concern matched to its own answer (transit for traffic/parking, UHERO on neighborhood character and on water/sewer), Auckland moved to evidence that the policy works. The old sentences on impact fees and on case-by-case TOD near rail stations were dropped with it | <!-- TODO(Alan) --> |
 
 ## Errors caught
 

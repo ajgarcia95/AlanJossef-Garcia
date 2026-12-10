@@ -67,6 +67,7 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-10 | Claude | Set up APA citation style | `data/sources-for-references.md`: the 13 sources the paper uses with author, date, title, location and what each supports, plus APA 7 in-text, reference-list and figure patterns. Not a formatted reference list | Chose APA; <!-- TODO(Alan) --> |
 | 2026-12-10 | Claude | Place my answer to instructor question 1 | Replaced my opening sentence with my "two-tier affordability crisis" sentence; added my "40th-percentile" phrase at the first Fair Market Rent mention; added my NLIHC renter-wage sentence ($22.81/hr affords $1,186 vs $2,642) in section 3 | <!-- TODO(Alan) --> |
 | 2026-12-10 | Claude | Place my answer to instructor question 2 | Replaced my "Conversely, if upzoning passes" paragraph with my revision (shift and flatten; flattening matters more for the next demand increase) | <!-- TODO(Alan) --> |
+| 2026-12-10 | Claude | Apply the two suggested word tweaks in my question 2 paragraph | "immediate" became "one-time"; "pure price spikes" became "mostly price increases" | Approved both |
 
 ## Errors caught
 

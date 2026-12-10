@@ -66,6 +66,7 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-10 | Claude | Read my instructor's feedback (issue #4) and start today's work | Summarized the 6 questions; added the Auckland 10.0-to-8.2 median multiple to the data file (instructor flagged it missing); looked up lower-wage renter numbers for question 1: NLIHC Out of Reach 2026 Urban Honolulu housing wage $50.81/hr, Hawaii average renter wage $22.81/hr (affords $1,186/month), and the 50%-of-median-family-income rent ($1,668) computed from checked data; started `drafts/2026-12-10-draft.md` as a copy of yesterday's revised draft | <!-- TODO(Alan) --> |
 | 2026-12-10 | Claude | Set up APA citation style | `data/sources-for-references.md`: the 13 sources the paper uses with author, date, title, location and what each supports, plus APA 7 in-text, reference-list and figure patterns. Not a formatted reference list | Chose APA; <!-- TODO(Alan) --> |
 | 2026-12-10 | Claude | Place my answer to instructor question 1 | Replaced my opening sentence with my "two-tier affordability crisis" sentence; added my "40th-percentile" phrase at the first Fair Market Rent mention; added my NLIHC renter-wage sentence ($22.81/hr affords $1,186 vs $2,642) in section 3 | <!-- TODO(Alan) --> |
+| 2026-12-10 | Claude | Place my answer to instructor question 2 | Replaced my "Conversely, if upzoning passes" paragraph with my revision (shift and flatten; flattening matters more for the next demand increase) | <!-- TODO(Alan) --> |
 
 ## Errors caught
 

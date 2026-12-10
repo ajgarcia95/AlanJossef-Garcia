@@ -109,3 +109,13 @@ https://uhero.hawaii.edu/brief-what-if-honolulu-upzoned-everywhere-lessons-for-s
 | Permitting speed | Median permit time about 9.5 months in 2024 | to check |
 | Neighborhood objections | Usually come from current residents (home values, neighborhood character); brief argues many owners of underbuilt lots would gain value | to check |
 | Traffic | The brief does not discuss traffic | n/a |
+| Auckland price-to-income | Real house prices roughly flat; the median multiple (price ÷ income) fell from about 10.0 to 8.2 | to check (added 2026-12-10; instructor flagged it as missing from this file) |
+
+## 7. Lower-wage renters (instructor question 1, 2026-12-10)
+
+| Point | Value | Source | Status |
+|---|---|---|---|
+| Housing wage, 2-BR, Urban Honolulu MSA | $50.81/hour (full-time wage needed to afford the FY2026 2-BR FMR at 30% of income) | NLIHC, Out of Reach 2026, Hawaii page ("Most Expensive Areas") | to check |
+| Average renter wage, Hawaii (statewide) | $22.81/hour | NLIHC, Out of Reach 2026, Hawaii State Facts | to check |
+| Rent affordable with a full-time job at the mean renter wage (statewide) | $1,186/month | NLIHC, Out of Reach 2026, Hawaii State Facts | to check |
+| Rent a "very low-income" family (50% of HUD median family income) can afford, FY2026 | $1,668/month (0.30 × 0.50 × $133,400 ÷ 12) | Computed from the verified FY2026 HUD median family income above | computed from checked data |

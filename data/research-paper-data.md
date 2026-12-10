@@ -119,3 +119,14 @@ https://uhero.hawaii.edu/brief-what-if-honolulu-upzoned-everywhere-lessons-for-s
 | Average renter wage, Hawaii (statewide) | $22.81/hour | NLIHC, Out of Reach 2026, Hawaii State Facts | checked (Alan, 2026-12-10) |
 | Rent affordable with a full-time job at the mean renter wage (statewide) | $1,186/month | NLIHC, Out of Reach 2026, Hawaii State Facts | checked (Alan, 2026-12-10) |
 | Rent a "very low-income" family (50% of HUD median family income) can afford, FY2026 | $1,668/month (0.30 × 0.50 × $133,400 ÷ 12) | Computed from the verified FY2026 HUD median family income above | computed from checked data |
+
+## 8. Outside demand and interest rates (draft 2 critique, 2026-12-10)
+
+| Point | Value | Source | Status |
+|---|---|---|---|
+| Honolulu County home sales by buyer origin, 2024 | 11,396 sales: 9,244 local, 1,752 mainland, 400 foreign. Non-local = 2,152 (about 19%) | State of Hawaii Data Book 2024, Table 21.39 (Title Guaranty of Hawaii data; DBEDT calculations). files.hawaii.gov/dbedt/economic/databook/2024-individual/21/213924.pdf | to check |
+| Same, 2023 | 9,851 sales: 7,880 local, 1,599 mainland, 372 foreign. Non-local = 1,971 (about 20%) | Same table | to check |
+| Vacation rentals, share of housing stock, 2025 | Honolulu 2.5% (vs. Kauaʻi 20%, Maui County 15%, Hawaiʻi County 9%); about 34,500 advertised vacation rentals statewide | UHERO, The Hawaiʻi Housing Factbook 2026 (Tyndall, Gordner, Inafuku & Park, May 7, 2026) | to check |
+| 30-year fixed mortgage rate, annual average | 2021: 2.96%; 2022: 5.34%; 2023: 6.81% | Freddie Mac Primary Mortgage Market Survey (FRED series MORTGAGE30US, set frequency to Annual). Values seen via a secondary page citing Freddie Mac; confirm on FRED | to check |
+
+⚠ Outside demand on Oʻahu is real but smaller than on the neighbor islands: about 4 in 5 Oʻahu buyers are local, and vacation rentals are 2.5% of Honolulu's housing stock.

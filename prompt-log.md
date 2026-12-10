@@ -71,6 +71,7 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-10 | Claude | Place my answer to instructor question 3 | Added my three sentences at the end of the recommendation paragraph (upzoning as a foundation, not a cure-all; 9,700 is about 15% of 64,490; different geography and timeline; pair with infrastructure and permitting). Claude checked 9,700 / 64,490 = 15.0% | <!-- TODO(Alan) --> |
 | 2026-12-10 | Claude | Place my answer to instructor question 4 | Replaced the whole objection paragraph with my revision: each concern matched to its own answer (transit for traffic/parking, UHERO on neighborhood character and on water/sewer), Auckland moved to evidence that the policy works. The old sentences on impact fees and on case-by-case TOD near rail stations were dropped with it | <!-- TODO(Alan) --> |
 | 2026-12-10 | Claude | Apply the two word fixes in my objection paragraph | "directly reduces" became "can reduce" (no traffic evidence in my sources); "confirms that ... actually works" became "suggests that ... works" (one city's results) | Approved both |
+| 2026-12-10 | Claude | Bring back the case-by-case TOD point? / Verify the UHERO and NLIHC numbers (instructor question 5) | Offered the clause as optional (about 20-25 words); listed each UHERO and NLIHC number to check | Skipped the TOD clause to save words. Checked every UHERO number (incl. Auckland 10.0 to 8.2) and the NLIHC numbers against the brief and the PDF; all match. Data file sections 6-7 marked checked |
 
 ## Errors caught
 

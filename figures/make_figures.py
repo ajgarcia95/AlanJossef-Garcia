@@ -6,6 +6,8 @@ capabilities/economic-research/spec.md (the spec calls it Figure 3).
 Figure 2: HUD 2-BR Fair Market Rent vs 30% of median family income (spec's Figure 1).
 Figure 3: price-to-income ratio, Oahu, 2016-2024 (spec's Figure 2).
 Data: data/research-paper-data.md.
+Titles and source notes are not drawn in the images: APA 7 puts the figure number
+and title above each figure and the source note below it, in the paper itself.
 
 Run from the repo root:  python3 figures/make_figures.py
 """
@@ -61,15 +63,7 @@ for idx in (0, peak, len(ratio) - 1):
                 textcoords="offset points", xytext=(0, 9), ha="center",
                 fontsize=10, color=TEXT)
 
-ax.set_title("Figure 3. Oʻahu median single-family home price as a multiple of\n"
-             "Honolulu County median household income, 2016–2024",
-             loc="left", fontsize=11.5, color=TEXT)
-fig.text(0.01, 0.01,
-         "Sources: Honolulu Board of REALTORS®, Annual Residential Resales Data for Oʻahu; "
-         "U.S. Census Bureau,\nSmall Area Income and Poverty Estimates (via FRED, series MHIHI15003A052NCEN). "
-         "Ratio = price ÷ income.",
-         fontsize=8.5, color=MUTED, ha="left", va="bottom")
-fig.tight_layout(rect=(0, 0.07, 1, 1))
+fig.tight_layout()
 fig.savefig(OUT / "figure3-price-to-income.png", dpi=300)
 plt.close(fig)
 
@@ -118,14 +112,7 @@ for side in ("top", "right"):
     ax.spines[side].set_visible(False)
 ax.set_xlabel("Quantity of housing (Q)", labelpad=18)
 ax.set_ylabel("Price of housing (P)", labelpad=22)
-ax.set_title("Figure 1. Inelastic supply, a demand increase, and the effect of upzoning",
-             loc="left", fontsize=11.5)
-fig.text(0.01, 0.01,
-         "Conceptual diagram, not drawn from data. E₁ → E₂: outside demand shifts D₁ to D₂ and, with steep S₁, "
-         "price rises\nsharply (P₁ → P₂). E₂ → E₃: upzoning makes supply flatter and shifts it right (S₂), "
-         "so quantity rises and price eases (P₂ → P₃).",
-         fontsize=8.5, color=MUTED, ha="left", va="bottom")
-fig.tight_layout(rect=(0, 0.08, 1, 1))
+fig.tight_layout()
 fig.savefig(OUT / "figure1-supply-demand.png", dpi=300)
 plt.close(fig)
 
@@ -164,15 +151,7 @@ for idx in (0, len(fy) - 1):
 ax.text(2020.0, 1800, "2-bedroom Fair Market Rent", color=TEXT, fontsize=10.5, ha="center")
 ax.text(2019.6, 2780, "30% of median family income ÷ 12", color=MUTED, fontsize=10.5, ha="center")
 
-ax.set_title("Figure 2. HUD two-bedroom Fair Market Rent vs. rent affordable at 30% of\n"
-             "median family income, Urban Honolulu, FY2016–FY2026",
-             loc="left", fontsize=11.5)
-fig.text(0.01, 0.01,
-         "Sources: U.S. Department of Housing and Urban Development (HUD), Fair Market Rents and Income Limits. "
-         "Fair Market Rent is\nHUD's 40th-percentile gross rent (rent plus utilities). Income is HUD's area median "
-         "family income (family, not household).",
-         fontsize=8.5, color=MUTED, ha="left", va="bottom")
-fig.tight_layout(rect=(0, 0.07, 1, 1))
+fig.tight_layout()
 fig.savefig(OUT / "figure2-hud-rent.png", dpi=300)
 plt.close(fig)
 for y, r, a in zip(fy, fmr, afford):

@@ -87,6 +87,7 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-10 | Claude | Suggest a second round of cuts | Five more (I-M): repeated infrastructure sentence; shorter Figure 1 sentence; "retain local workers" add-on; unsourced remote-worker aside; shorter lead-in to section 3 | Took all five; Claude applied them with its suggested wording for J and M |
 | 2026-12-10 | Claude | Re-run the page test | 4 pages: page 4 has 21 of 23 lines filled (2 spare lines). Body 1,074 words incl. headings and citations | <!-- TODO(Alan) --> |
 | 2026-12-11 | Claude | Check and place my two new reference entries (Freddie Mac; DBEDT 2024 Data Book) | Both follow APA 7. Placed them in alphabetical order (Freddie Mac after Bond-Smith; DBEDT 2025 after DBEDT 2024), italicized the titles, and added a missing space before "(Table 21.39)" | Wrote both entries myself |
+| 2026-12-11 | Claude | Redraw the three figures for APA format | Removed the titles and source notes drawn inside the images (APA puts the number and title above each figure and the Note below it, in the paper); data and design unchanged | <!-- TODO(Alan) --> |
 
 ## Errors caught
 

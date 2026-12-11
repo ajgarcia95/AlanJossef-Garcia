@@ -92,6 +92,10 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-11 | Claude | (Found while checking the assembled PDF) | Claude's own cut F on 12/10 deleted the shelter clause together with the space before "versus," leaving "September 2026versus." Fixed in the draft and the paper | <!-- TODO(Alan) --> |
 | 2026-12-11 | Claude | Mark Table 21.39 verified | Data file section 8 marked checked (buyer-origin counts behind the 19%); vacation-rental row marked not used | Checked Table 21.39 myself: 11,396 sales, 1,752 mainland, 400 foreign |
 
+### Reflection
+
+Using AI helped me most with structuring the four-page outline, connecting microeconomic concepts like supply inelasticity and subsidy incidence to local data, and catching gaps between my text and my charts during revisions. Where the process fell short was when early drafts went beyond my actual datasets—such as claiming rents outpaced median family income when my chart showed the opposite, or including unverified claims about out-migration and statewide vacation rentals—which AI review helped me catch and remove. The clearest verification catch happened while checking the data behind Figure 3, when the AI flagged two conflicting 2017 Honolulu County median household income figures ($80,947 from FRED versus $79,642 from an older State Data Book); I checked the FRED Census SAIPE series directly myself and confirmed $80,947 was the right figure to keep. That verification habit confirmed my Figure 3 ratios were accurate and kept an earlier estimate out of my paper. Next time, I will pull and verify all primary data tables in a locked spreadsheet before drafting any prose so every number I write with comes from a confirmed source.
+
 ## Errors caught
 
 Where a model's output was wrong and how I caught it.
@@ -100,3 +104,4 @@ Where a model's output was wrong and how I caught it.
 |---|---|---|---|
 | 2026-10-16 | Me (spec) | Pasted labor formula lost its ^ exponent (superscript flattened) | Claude flagged it while reviewing my line |
 | 2026-10-16 | Me (audit) | First reported season profit as $42,762 (the published target) instead of the model's $42,775 | Claude noticed the figure didn't match the workbook; I rechecked the Summary sheet |
+| 2026-12-09 | Claude | 2017 Honolulu County median household income came back with two conflicting values: $80,947 (FRED, Census SAIPE) vs. $79,642 (2019 State Data Book, an earlier estimate) | Checked the FRED SAIPE series myself and kept $80,947, the value Figure 3 uses |

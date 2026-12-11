@@ -90,6 +90,7 @@ Meanwhile, Claude ran a separate set of verification checks in Stage 3. Specific
 | 2026-12-11 | Claude | Redraw the three figures for APA format | Removed the titles and source notes drawn inside the images (APA puts the number and title above each figure and the Note below it, in the paper); data and design unchanged | <!-- TODO(Alan) --> |
 | 2026-12-11 | Claude | Assemble the final paper (APA): title page, body, references, figures with captions; PDF to `analysis/research-paper.pdf` | `analysis/build_research_paper.js` builds `research-paper.docx` from draft 2 and the figures, then PDF: title page (p. 1), body (pp. 2-5, exactly 4 pages), References (pp. 6-7), Figures 1-3 (pp. 8-10) with bold number, italic title above and Note below. Caption titles and notes are Claude's wording, adapted from the earlier figure titles. Checked: no repo URL anywhere; my name only on the title page; author removed from the PDF's file properties | <!-- TODO(Alan) --> |
 | 2026-12-11 | Claude | (Found while checking the assembled PDF) | Claude's own cut F on 12/10 deleted the shelter clause together with the space before "versus," leaving "September 2026versus." Fixed in the draft and the paper | <!-- TODO(Alan) --> |
+| 2026-12-11 | Claude | Mark Table 21.39 verified | Data file section 8 marked checked (buyer-origin counts behind the 19%); vacation-rental row marked not used | Checked Table 21.39 myself: 11,396 sales, 1,752 mainland, 400 foreign |
 
 ## Errors caught
 
